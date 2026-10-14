@@ -1509,6 +1509,23 @@
     }
   },
   "portfolioItems": {
+    "pampered-pooch": {
+      "title": "Pampered Pooch",
+      "client": "Pampered Pooch Porthcawl",
+      "status": "Live",
+      "summary": "A website for a dog grooming business in Porthcawl, with services, prices, recent grooms and online enquiries on one page.",
+      "description": "Pampered Pooch is a one-person dog grooming business on Victoria Avenue in Porthcawl. The site answers the questions a new customer has before booking: what each groom includes and what it costs, what recent grooms look like, what other customers say, how booking works and where to find the salon. Customers can send an enquiry through a form that goes straight to the groomer's inbox, tap to call, or open WhatsApp from any page. Every page is pre-rendered to plain HTML with vite-ssg, so it loads quickly on mobile data, and structured data for the business, its services and its FAQs helps Google and AI search tools show the address, phone number and prices. Gallery photos are served as responsive WebP images in three sizes. Accessibility is checked against WCAG 2.2 AA with automated axe tests, and the site deploys to GitHub Pages on the business's own domain through GitHub Actions.",
+      "features": [
+        "Services and starting prices laid out on one page",
+        "Enquiry form delivered straight to the groomer's inbox, with spam protection",
+        "Tap-to-call and WhatsApp booking from any page",
+        "Gallery of recent grooms with responsive WebP images",
+        "Customer reviews, FAQs and an embedded map",
+        "LocalBusiness and FAQ structured data for search and AI answers",
+        "WCAG 2.2 AA accessibility, tested with axe"
+      ],
+      "category": "Dog grooming website"
+    },
     "intercopy": {
       "title": "InterCopy",
       "client": "Mason Jones",

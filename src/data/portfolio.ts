@@ -10,6 +10,22 @@ import type { PortfolioItem } from '../types'
  */
 export const portfolioItems: PortfolioItem[] = [
   {
+    slug: 'pampered-pooch',
+    tech: [
+      'Vue 3',
+      'TypeScript',
+      'vite-ssg',
+      'Tailwind CSS',
+      'EmailJS',
+      'Schema.org structured data',
+      'Playwright + axe',
+      'GitHub Actions',
+      'GitHub Pages',
+    ],
+    externalLink: 'https://pamperedpoochporthcawl.co.uk',
+    heroImage: '/portfolio/pampered-pooch.jpg',
+  },
+  {
     slug: 'intercopy',
     tech: [
       '.NET 10',
