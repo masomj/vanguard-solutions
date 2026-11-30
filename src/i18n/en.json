@@ -987,100 +987,114 @@
   },
   "seo": {
     "home": {
-      "title": "Web Design and Software for UK Businesses | Vanguard Digital Solutions",
+      "title": "Web Design and Software for UK Businesses – Vanguard Digital Solutions",
       "description": "Fast websites, online shops, booking systems and bespoke software for small businesses across the UK. Starting prices from £100 and a fixed written quote.",
-      "ogTitle": "Websites Built to Bring In Work | Vanguard Digital Solutions",
+      "ogTitle": "Websites Built to Bring In Work – Vanguard Digital Solutions",
       "ogDescription": "Web design and bespoke software for UK businesses. Starting prices on the site and a fixed written quote before work begins."
     },
     "about": {
-      "title": "About Vanguard | One-Person Web Design and Software Studio",
+      "title": "About Vanguard – One-Person Web Design and Software Studio",
       "description": "A one-person web design and software studio working with businesses across the UK. Direct contact with the developer and fixed written quotes.",
       "ogTitle": "About Vanguard Digital Solutions",
       "ogDescription": "A one-person studio building websites and web applications for businesses across the UK."
     },
     "services": {
-      "title": "Web Design and Development Services | Vanguard Digital Solutions",
+      "title": "Web Design and Development Services – Vanguard Digital Solutions",
       "description": "Small business websites, online shops, booking systems and bespoke web applications for businesses across the UK, with starting prices on the site.",
       "ogTitle": "Web Design and Development Services, UK-wide",
       "ogDescription": "Small business websites, eCommerce, booking systems and bespoke web applications from a UK studio."
     },
     "serviceEcommerce": {
-      "title": "eCommerce Website Design for UK Retailers | Vanguard",
+      "title": "eCommerce Website Design for UK Retailers – Vanguard",
       "description": "Online shops for independent retailers across the UK. Secure Stripe and PayPal checkout, stock control, and no monthly platform fee.",
       "ogTitle": "Online Shops Built for Independent UK Retailers",
       "ogDescription": "Custom eCommerce with secure payments and stock control, and no compulsory monthly platform fee."
     },
     "serviceBooking": {
-      "title": "Online Booking Systems for UK Businesses | Vanguard",
+      "title": "Online Booking Systems for UK Businesses – Vanguard",
       "description": "Online booking built into your own website. Live availability, deposits, automatic reminders, and Booksy or Square integration. From £400.",
       "ogTitle": "Stop Losing Bookings to Voicemail",
       "ogDescription": "Booking systems for salons, clinics and trades across the UK, wired into your own calendar with automatic reminders."
     },
     "serviceBusinessWebsite": {
-      "title": "Business Website Design, UK-wide | Vanguard",
+      "title": "Business Website Design, UK-wide – Vanguard",
       "description": "Professional business websites from £100 for firms across the UK. A dedicated page per service, SEO built in, and content you can update yourself.",
       "ogTitle": "Business Websites for UK Firms",
       "ogDescription": "Fast, clear websites for professional services, trades and organisations across the UK. From £100."
     },
     "serviceBespoke": {
-      "title": "Bespoke Software Development, UK-wide | Vanguard",
+      "title": "Bespoke Software Development, UK-wide – Vanguard",
       "description": "Custom web applications, client portals, internal dashboards and system integrations, built on .NET and Microsoft Azure for UK businesses.",
       "ogTitle": "Bespoke Web Applications and Custom Software",
       "ogDescription": "Client portals, internal tools and integrations built around how your business works, with clear advice on whether to build or buy."
     },
     "technology": {
-      "title": "Web Development Technology | Vanguard Digital Solutions",
+      "title": "Web Development Technology – Vanguard Digital Solutions",
       "description": "Vue, TypeScript, .NET and Azure, plus WCAG 2.2 accessibility, UK GDPR compliance and Core Web Vitals: the standards behind every site I build.",
       "ogTitle": "Web Development Technology Stack",
       "ogDescription": "The stack and standards behind modern, accessible, secure websites and web applications."
     },
     "process": {
-      "title": "How I Work: The Delivery Process | Vanguard Digital Solutions",
+      "title": "How I Work: The Delivery Process – Vanguard Digital Solutions",
       "description": "Most small business sites launch in 2 to 6 weeks. Five stages from first enquiry to handover: discovery, proposal, requirements, milestone build and launch.",
       "ogTitle": "How I Work: From Enquiry to Launch",
       "ogDescription": "A milestone-based process from discovery to launch, with quality checks at every stage and regular written updates."
     },
     "smallBusiness": {
-      "title": "Small Business Websites from £100 | Vanguard Digital Solutions",
+      "title": "Small Business Websites from £100 – Vanguard Digital Solutions",
       "description": "Affordable, mobile-friendly websites from £100 for tradespeople, salons and consultants anywhere in the UK.",
       "ogTitle": "Small Business Websites, UK-wide",
       "ogDescription": "Affordable websites for trades, salons, cafés and consultants across the UK."
     },
     "pricing": {
-      "title": "Website Prices from £100 | Vanguard Digital Solutions",
+      "title": "Website Prices from £100 – Vanguard Digital Solutions",
       "description": "What a small business website costs. Websites from £100, booking and payment integration from £400, care plan from £35 a month. UK-wide.",
       "ogTitle": "Website Prices from £100",
       "ogDescription": "Starting prices for small business websites, online shops and booking systems, listed on one page."
     },
     "contact": {
-      "title": "Get a Quote | Vanguard Digital Solutions",
+      "title": "Get a Quote – Vanguard Digital Solutions",
       "description": "Get a free, no-obligation quote for your website or web application. Every enquiry gets a written reply within 24 hours.",
       "ogTitle": "Contact Vanguard Digital Solutions",
       "ogDescription": "Request a free quote for web design and software from a UK studio."
     },
     "cookiePolicy": {
-      "title": "Cookie Policy | Vanguard Digital Solutions",
+      "title": "Cookie Policy – Vanguard Digital Solutions",
       "description": "How Vanguard Digital Solutions uses cookies, which cookies are set, how long they last, and how to change or withdraw your consent at any time.",
       "ogTitle": "Cookie Policy",
       "ogDescription": "Cookie policy and your privacy choices."
     },
     "notFound": {
-      "title": "Page Not Found | Vanguard Digital Solutions",
+      "title": "Page Not Found – Vanguard Digital Solutions",
       "description": "This page could not be found. Browse web design and development services, or get in touch for a free quote.",
       "ogTitle": "404 Page Not Found",
       "ogDescription": "This page could not be found. Explore the services, or get in touch for a free quote."
     },
     "portfolio": {
-      "title": "Work and Case Studies | Vanguard Digital Solutions",
+      "title": "Work and Case Studies – Vanguard Digital Solutions",
       "description": "Websites, online shops and software built by Vanguard Digital Solutions. New case studies are added as projects launch.",
       "ogTitle": "Work by Vanguard Digital Solutions",
       "ogDescription": "Websites, online shops and software built by Vanguard Digital Solutions."
     },
     "portfolioDetail": {
-      "title": "Project Case Study | Vanguard Digital Solutions",
+      "title": "Project Case Study – Vanguard Digital Solutions",
       "description": "A case study from Vanguard Digital Solutions, covering the brief, the build and the technology used for a real client project.",
       "ogTitle": "Project Case Study",
-      "ogDescription": "A web design and development case study from Vanguard Digital Solutions."
+      "ogDescription": "A web design and development case study from Vanguard Digital Solutions.",
+      "items": {
+        "pampered-pooch": {
+          "title": "Dog Grooming Website Case Study: Pampered Pooch – Vanguard",
+          "description": "How Vanguard built a fast, mobile-first website for Pampered Pooch, a dog grooming business in Porthcawl, with services, prices and online enquiries.",
+          "ogTitle": "Dog Grooming Website Case Study: Pampered Pooch",
+          "ogDescription": "A website for a Porthcawl dog grooming business, with services, prices, recent grooms and online enquiries on one page."
+        },
+        "intercopy": {
+          "title": "InterCopy Case Study: Translation Management Platform – Vanguard",
+          "description": "How Vanguard is building InterCopy, a translation management platform for teams shipping products in several languages, with .NET, Vue and a Figma plugin.",
+          "ogTitle": "InterCopy Case Study: Translation Management Platform",
+          "ogDescription": "A translation management platform for teams shipping products in several languages."
+        }
+      }
     },
     "fallbackTitle": "Vanguard Digital Solutions"
   },

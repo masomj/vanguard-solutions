@@ -30,11 +30,24 @@ const pathLabelKeys: Record<string, string> = {
 
 export function useSeoMeta() {
   const route = useRoute()
-  const { t } = useI18n()
+  const { t, te } = useI18n()
   const basePath = computed(() => route.path.replace(/\/+$/, '') || '/')
 
   const seoKey = computed(() => (route.meta.seoKey as string | undefined) ?? null)
-  const seoBaseKey = computed(() => (seoKey.value ? `seo.${seoKey.value}` : null))
+  /**
+   * Base i18n key for this page's meta. Case studies share one route, so each
+   * gets its own block under `seo.portfolioDetail.items.<slug>`; without it
+   * every case study would ship the same title and description.
+   */
+  const seoBaseKey = computed(() => {
+    if (!seoKey.value) return null
+    const slug = route.params.slug
+    if (seoKey.value === 'portfolioDetail' && typeof slug === 'string') {
+      const itemKey = `seo.portfolioDetail.items.${slug}`
+      if (te(`${itemKey}.title`)) return itemKey
+    }
+    return `seo.${seoKey.value}`
+  })
 
   /** True on the catch-all route, which must never be indexed or canonicalised. */
   const isNotFound = computed(() => seoKey.value === 'notFound')
@@ -47,6 +60,9 @@ export function useSeoMeta() {
    */
   const isNoindex = computed(() => isNotFound.value || (route.meta.noindex as boolean | undefined) === true)
 
+  // Never use "|" in these strings: vue-i18n treats it as a plural separator
+  // and t() returns only one segment. Use an en dash. scripts/check-i18n.mjs
+  // fails the build if a "|" creeps back in.
   const title = computed(() => {
     if (!seoBaseKey.value) return t('seo.fallbackTitle')
     return t(`${seoBaseKey.value}.title`)
