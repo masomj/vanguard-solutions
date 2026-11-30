@@ -4,6 +4,7 @@ import { useCookieConsent } from './useCookieConsent'
 
 const GA_MEASUREMENT_ID = 'G-3P6Z7MTJLN'
 let scriptLoaded = false
+let lastTrackedUrl: string | null = null
 
 function injectGtagScript(): void {
   if (scriptLoaded) return
@@ -20,6 +21,7 @@ function injectGtagScript(): void {
     window.dataLayer.push(arguments)
   }
   window.gtag('js', new Date())
+  // Page views are sent explicitly by trackPageView, so config must not send one.
   window.gtag('config', GA_MEASUREMENT_ID, { send_page_view: false })
 }
 
@@ -42,11 +44,30 @@ function removeGtagScript(): void {
   })
 
   scriptLoaded = false
+  lastTrackedUrl = null
 }
 
-function trackPageView(path: string): void {
-  if (!scriptLoaded || !window.gtag) return
-  window.gtag('config', GA_MEASUREMENT_ID, { page_path: path })
+/**
+ * Send a GA4 page_view for the URL currently in the address bar.
+ *
+ * page_location is the full href, so gclid and utm_* on the landing URL reach
+ * GA4 on the very first hit and the session is attributed to its real source.
+ * Deduped by URL so the consent watcher and the router hook can never count
+ * the same page twice.
+ */
+function trackPageView(): void {
+  try {
+    if (!scriptLoaded || typeof window.gtag !== 'function') return
+    const url = window.location.href
+    if (url === lastTrackedUrl) return
+    lastTrackedUrl = url
+    window.gtag('event', 'page_view', {
+      page_location: url,
+      page_title: document.title,
+    })
+  } catch {
+    // Analytics must never break the app.
+  }
 }
 
 /**
@@ -65,7 +86,9 @@ export function trackEvent(name: string, params?: Record<string, unknown>): void
 }
 
 export function useAnalytics(): void {
-  const { consentStatus, hasConsented } = useCookieConsent()
+  if (import.meta.env.SSR) return
+
+  const { consentStatus } = useCookieConsent()
   const router = useRouter()
 
   watch(
@@ -73,7 +96,9 @@ export function useAnalytics(): void {
     (status) => {
       if (status === 'accepted') {
         injectGtagScript()
-        trackPageView(router.currentRoute.value.fullPath)
+        // The landing page (or the page the visitor accepted cookies on).
+        // Title is already correct here: it comes from the pre-rendered HTML.
+        void router.isReady().then(trackPageView)
       } else if (status === 'declined') {
         removeGtagScript()
       }
@@ -81,9 +106,9 @@ export function useAnalytics(): void {
     { immediate: true },
   )
 
-  router.afterEach((to) => {
-    if (hasConsented.value) {
-      trackPageView(to.fullPath)
-    }
+  router.afterEach((_to, _from, failure) => {
+    if (failure) return
+    // Give the new page a moment to render so useHead has updated the title.
+    window.setTimeout(trackPageView, 100)
   })
 }
