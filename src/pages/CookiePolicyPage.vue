@@ -37,6 +37,11 @@
                 <td>{{ t('cookiePolicy.gidPurpose') }}</td>
                 <td>{{ t('cookiePolicy.gidDuration') }}</td>
               </tr>
+              <tr>
+                <td>_gcl_au</td>
+                <td>{{ t('cookiePolicy.gclPurpose') }}</td>
+                <td>{{ t('cookiePolicy.gclDuration') }}</td>
+              </tr>
             </tbody>
           </table>
 

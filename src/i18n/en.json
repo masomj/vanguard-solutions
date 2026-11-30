@@ -56,8 +56,8 @@
   },
   "cookieBanner": {
     "ariaLabel": "Cookie consent",
-    "messageA": "This site uses cookies to analyse traffic and improve your experience.",
-    "messageB": "Click \"Accept\" to allow analytics cookies, or \"Decline\" to browse without them.",
+    "messageA": "This site uses cookies to see how visitors use it and how well our Google ads are working.",
+    "messageB": "Click \"Accept\" to allow these cookies, or \"Decline\" to browse without them.",
     "learnMore": "Learn more",
     "decline": "Decline",
     "accept": "Accept"
@@ -947,7 +947,7 @@
     "whatAreCookiesHeading": "What are cookies?",
     "whatAreCookiesBody": "Cookies are small text files stored on your device when you visit a website. They help website operators understand how visitors interact with their site.",
     "cookiesWeUseHeading": "Cookies this site uses",
-    "cookiesWeUseBody": "This website uses only analytics cookies provided by Google Analytics 4 (GA4).",
+    "cookiesWeUseBody": "This website uses cookies from Google Analytics 4 (GA4) and Google Ads. They are only set if you click Accept.",
     "tableCookie": "Cookie",
     "tablePurpose": "Purpose",
     "tableDuration": "Duration",
@@ -957,12 +957,14 @@
     "gaSessionDuration": "2 years",
     "gidPurpose": "Distinguishes unique visitors",
     "gidDuration": "24 hours",
+    "gclPurpose": "Links a visit from one of our Google ads to a later enquiry",
+    "gclDuration": "90 days",
     "analyticsHeading": "Why analytics are used",
-    "analyticsBody": "Google Analytics 4 is used to understand how visitors use this site, which pages are most popular, and how the experience can be improved. No personal data is collected beyond default GA4 processing, and IP anonymisation is enabled.",
+    "analyticsBody": "Google Analytics 4 is used to understand how visitors use this site, which pages are most popular, and whether people who arrive from our Google ads go on to get in touch. These cookies are never used to show you personalised ads.",
     "consentHeading": "Your consent",
-    "consentBody": "Analytics cookies are only set after you click Accept on the cookie banner. If you decline or ignore the banner, no analytics cookies are set.",
+    "consentBody": "Cookies are only set after you click Accept on the cookie banner. If you decline or ignore the banner, no cookies are set. Google still receives a basic signal when a page is viewed or the contact form is sent, with no cookie and nothing that links one visit to another. Google uses these signals in aggregate to estimate overall traffic. This is called Google Consent Mode.",
     "manageHeading": "Managing your preferences",
-    "manageBody": "You can change your cookie preferences at any time using the controls below. If you revoke consent, analytics cookies are removed and tracking stops immediately.",
+    "manageBody": "You can change your cookie preferences at any time using the controls below. If you withdraw consent, Google cookies are removed straight away and only the cookieless signals described above are sent.",
     "currentPreferenceHeading": "Your current preference",
     "statusLabel": "Status:",
     "accepted": "Accepted",
@@ -976,7 +978,7 @@
     "googlePolicy": "Google Privacy Policy",
     "furtherInfoPart2": "If you have questions about how cookies are used here, please",
     "contactUs": "get in touch",
-    "lastUpdated": "Last updated: October 2026"
+    "lastUpdated": "Last updated: November 2026"
   },
   "notFound": {
     "title": "Page Not Found",
