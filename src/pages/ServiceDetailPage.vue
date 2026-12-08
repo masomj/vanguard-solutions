@@ -44,9 +44,27 @@
       <RuledGrid :items="whoFor" :columns="4" numbered />
     </PageSection>
 
+    <PageSection
+      v-if="serviceKey === 'bespoke'"
+      kicker="03"
+      heading-id="public-sector-heading"
+      :heading="c('publicSector.heading')"
+      :subtitle="c('publicSector.subtitle')"
+      tone="white"
+    >
+      <div class="prose-vds text-lg max-w-3xl mb-10">
+        <p>{{ c('publicSector.p1') }}</p>
+        <p>{{ c('publicSector.p2') }}</p>
+      </div>
+      <RuledList :items="publicSectorItems" />
+      <p class="mt-10 mb-0 text-lg">
+        <router-link to="/contact" class="font-semibold text-ink">{{ c('publicSector.cta') }}</router-link>
+      </p>
+    </PageSection>
+
     <FaqSection
       :items="faqItems"
-      kicker="03"
+      :kicker="serviceKey === 'bespoke' ? '04' : '03'"
       :heading="c('faq.heading')"
       :subtitle="c('faq.subtitle')"
       heading-id="service-faq-heading"
@@ -86,6 +104,10 @@ function c(suffix: string): string {
 }
 
 const features = computed(() => [1, 2, 3, 4, 5, 6, 7, 8].map((n) => c(`included.f${n}`)))
+
+const publicSectorItems = computed(() =>
+  [1, 2, 3, 4, 5, 6].map((n) => c(`publicSector.items[${n - 1}]`))
+)
 
 const whoFor = computed(() =>
   [1, 2, 3, 4].map((n) => ({

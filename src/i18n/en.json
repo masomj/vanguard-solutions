@@ -153,8 +153,36 @@
         }
       ]
     },
+    "bespoke": {
+      "kicker": "02 / Bespoke software",
+      "heading": "Software for the jobs a website can't do",
+      "p1": "Alongside websites, I build custom web applications: client portals, case management tools, internal dashboards and the integrations that join separate systems up. This is the work I have done professionally for four years, mostly for UK public sector organisations, including clinical web applications for NHS Wales.",
+      "p2": "Most of those builds run on C# and .NET with a TypeScript front end, hosted on Microsoft Azure. Automated tests and a CI pipeline go in from the first week, so the software can still be changed safely years after launch.",
+      "items": [
+        {
+          "title": "Case and records systems",
+          "description": "For staff who track applications, cases or inspections in spreadsheets and email, and lose time finding where something is up to."
+        },
+        {
+          "title": "Client and resident portals",
+          "description": "A secure place for customers, tenants or members of the public to check progress and send information without phoning in."
+        },
+        {
+          "title": "Integrations",
+          "description": "Connecting a booking system to a finance package, or a CRM to a website, so data typed in once reaches everywhere it is needed."
+        },
+        {
+          "title": "Dashboards and reporting",
+          "description": "Reports drawn from live data, so the monthly figures stop taking two days to put together by hand."
+        }
+      ],
+      "publicHeading": "Public sector work",
+      "publicBody": "I am looking to take on public sector contracts through Vanguard, particularly for councils, NHS trusts, housing associations and universities. Smaller projects that a large supplier would price out of reach are a good fit. The expectations that come with this work are familiar to me already, from the accessibility regulations to data protection impact assessments.",
+      "link": "Bespoke software in detail",
+      "cta": "Discuss a project"
+    },
     "pricing": {
-      "kicker": "02 / Pricing",
+      "kicker": "03 / Pricing",
       "heading": "Prices on the page",
       "body": "You can see what a website costs without booking a call. These are starting prices, and you get a fixed written quote before any work begins.",
       "link": "Full pricing and FAQs",
@@ -182,11 +210,11 @@
       "careNote": "Optional care plan from £35 a month: hosting, updates, backups, monitoring and small content changes. Cancel any time. Not VAT registered."
     },
     "work": {
-      "kicker": "03 / Recent work",
+      "kicker": "04 / Recent work",
       "readCaseStudy": "Read the case study"
     },
     "process": {
-      "kicker": "04 / Process",
+      "kicker": "05 / Process",
       "heading": "Five stages, paid in milestones",
       "learnMore": "The full process",
       "stageLabel": "Stage {n}",
@@ -215,7 +243,7 @@
       "payment": "Payment: a deposit to start, a payment at an agreed midpoint, the balance on launch."
     },
     "standards": {
-      "kicker": "05 / Standards",
+      "kicker": "06 / Standards",
       "heading": "What every job comes with",
       "body": "Vanguard is one developer with four years of professional full-stack experience. A five-page site for a plumber gets the same engineering as a client portal.",
       "link": "About Vanguard",
@@ -243,7 +271,7 @@
       ]
     },
     "faq": {
-      "kicker": "06 / Questions",
+      "kicker": "07 / Questions",
       "heading": "Before you ask",
       "ctaText": "Something else? Ask me directly.",
       "q1": "Where are you based, and does it matter?",
@@ -1473,6 +1501,21 @@
         "heading": "What Bespoke Software Costs",
         "body": "Bespoke work is quoted individually because scope varies more than in any other kind of project: the same short description can mean two weeks or six months. You start with a free discovery conversation by email or phone, a clear view on whether building is the right call, and a fixed written quote with its assumptions and exclusions before any work begins.",
         "cta": "Start with a conversation"
+      },
+      "publicSector": {
+        "heading": "Public Sector Work",
+        "subtitle": "Councils, NHS trusts, housing associations and universities.",
+        "p1": "Most of my professional work has been inside the UK public sector, building systems that staff and members of the public rely on, including clinical web applications for NHS Wales. I want Vanguard to do more of that work directly, and I respond to tenders and requests for quotation from public bodies.",
+        "p2": "A one-person supplier suits contracts that are too small or too specific to interest a large agency. You deal with the developer throughout, and the work is delivered to the standards public bodies are held to.",
+        "items": [
+          "WCAG 2.2 AA accessibility, meeting the Public Sector Bodies Accessibility Regulations, with a draft accessibility statement",
+          "Delivery shaped around the GDS Service Standard, from discovery through to live",
+          "Support with data protection impact assessments and records of processing",
+          "A backlog you can see at any time, with user stories and acceptance criteria agreed before each build",
+          "Working software on a test environment at every milestone, so you can check progress for yourself",
+          "Source code and documentation handed over, with hosting accounts in your organisation's name"
+        ],
+        "cta": "To discuss a tender or an early market engagement, get in touch."
       },
       "faq": {
         "heading": "Questions About Bespoke Software",
