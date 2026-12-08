@@ -2,6 +2,7 @@
   <div>
     <HeroSection />
     <ServicesOverview />
+    <BespokeSection />
     <PricingPreview />
     <FeaturedWork />
     <ProcessSection />
@@ -22,6 +23,7 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import HeroSection from '../components/home/HeroSection.vue'
 import ServicesOverview from '../components/home/ServicesOverview.vue'
+import BespokeSection from '../components/home/BespokeSection.vue'
 import PricingPreview from '../components/home/PricingPreview.vue'
 import FeaturedWork from '../components/home/FeaturedWork.vue'
 import ProcessSection from '../components/home/ProcessSection.vue'

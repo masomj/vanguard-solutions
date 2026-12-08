@@ -20,8 +20,9 @@ src/
 ├── components/
 │   ├── layout/              SiteHeader, SiteFooter, SkipLink, MobileMenu,
 │   │                        NavDropdown -- the page shell.
-│   ├── home/                Home-page sections + CallToAction (reused by
-│   │                        most pages as the closing section).
+│   ├── home/                Home-page sections (incl. BespokeSection) +
+│   │                        CallToAction (reused by most pages as the
+│   │                        closing section).
 │   ├── services/             ServiceCard.
 │   ├── portfolio/           PortfolioCard, PortfolioEmptyState.
 │   ├── contact/              ContactForm, FormField.
